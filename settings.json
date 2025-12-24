@@ -1,0 +1,13 @@
+{
+  "password_salt": "<salt_here>",
+  "password_hash": "<hash_here>",
+  "whitelist": [
+    {
+      "vid": "<VID>",
+      "pid": "<PID>",
+      "serial": "<SERIAL>",
+      "class": "USB"
+    }
+  ]
+}
+
