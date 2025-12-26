@@ -122,8 +122,8 @@ The system is highly suitable for **Windows environments**, offering a scalable 
 
 ##  Supervision
 
-* **Upendra** – Senior Security Analyst
-* **Krishna** – Junior Security Analyst
+* **Upendra** – Senior Security Analyst, Supraja Technologies
+* **Krishna** – Junior Security Analyst, Supraja Technologies
 
 
 ##  License
